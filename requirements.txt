@@ -1,0 +1,21 @@
+# AI-Powered Smart Retail Product Assistant
+# Tested with Python 3.10 - 3.12 on Windows (3.13 also works for most packages,
+# but 3.11 or 3.12 is the safest choice for sentence-transformers / chromadb).
+
+streamlit>=1.40,<2.0
+pandas>=2.2,<3.0
+python-dotenv>=1.0,<2.0
+requests>=2.32,<3.0
+
+# RAG: embeddings + vector database
+sentence-transformers>=3.0,<6.0
+chromadb>=0.5,<2.0
+
+# LLM (Google Gemini - free tier available)
+google-genai>=1.0,<3.0
+
+# External web search (Tavily - free tier available)
+tavily-python>=0.5,<1.0
+
+# Testing
+pytest>=8.0,<10.0
